@@ -1,0 +1,31 @@
+{
+  "budget": 7,
+  "available_points": 78,
+  "optimal": {
+    "tests": [
+      "display",
+      "limits",
+      "retry"
+    ],
+    "minutes": 7,
+    "within_budget": true,
+    "points": 63,
+    "uncovered": [
+      "lost_credit"
+    ]
+  },
+  "proposal": {
+    "tests": [
+      "limits",
+      "receipt",
+      "reconcile"
+    ],
+    "minutes": 7,
+    "within_budget": true,
+    "points": 53,
+    "uncovered": [
+      "double_debit"
+    ]
+  },
+  "gap_points": 10
+}

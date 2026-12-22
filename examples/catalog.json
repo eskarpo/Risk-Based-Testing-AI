@@ -1,0 +1,10 @@
+{
+  "risks": {"double_debit": 25, "false_success": 20, "lost_credit": 15, "stale_ui": 6, "overdraft": 12},
+  "tests": {
+    "retry": {"minutes": 4, "covers": ["double_debit", "false_success"]},
+    "reconcile": {"minutes": 3, "covers": ["false_success", "lost_credit"]},
+    "receipt": {"minutes": 2, "covers": ["false_success", "stale_ui"]},
+    "limits": {"minutes": 2, "covers": ["overdraft"]},
+    "display": {"minutes": 1, "covers": ["stale_ui"]}
+  }
+}
